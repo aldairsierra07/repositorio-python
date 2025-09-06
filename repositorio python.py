@@ -16,4 +16,5 @@ resta = numero_uno - numero_dos
 print('resta =',resta)
 
 multiplicacion = numero_uno * numero_dos
-print('multiplicacion ='multiplicacion)
+print('multiplicacion =',multiplicacion)
+
